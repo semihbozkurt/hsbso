@@ -1,0 +1,27 @@
+.see{
+    display: block !important;
+}
+#DolapAlan{
+    display: none;
+    height: 120px;
+    width: 180px;
+    position: fixed;
+    top: 0; left: 0;
+}
+
+#Envanter{
+    background-image: url('EnvanterKutusu.png');
+    background-repeat: repeat;
+    height: 100%;
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+}
+.Eleman{
+    height: 60px;
+    width: 60px;
+}
+
+#eE1{background-image: url('Ee1pix.png'); background-position: center; background-repeat: no-repeat; display: none;}
+#eE2{background-image: url('eE2pix.png'); background-position: center; background-repeat: no-repeat; display: none;}
+#eE3{background-image: url('eE3pix.png'); background-position: center; background-repeat: no-repeat; display: none;}
