@@ -3,25 +3,27 @@
 }
 #DolapAlan{
     display: none;
-    height: 120px;
-    width: 180px;
+    height: 150px;
+    width: 150px;
     position: fixed;
     top: 0; left: 0;
 }
 
 #Envanter{
-    background-image: url('EnvanterKutusu.png');
-    background-repeat: repeat;
+    background-image: url('Dolap.png');
+    background-size: contain;
     height: 100%;
     width: 100%;
     display: grid;
-    grid-template-columns: repeat(3,1fr);
+    list-style: none;
+    grid-template-columns: repeat(2,1fr);
 }
 .Eleman{
-    height: 60px;
-    width: 60px;
+    height: 75px;
+    width: 75px;
+    background-position: center; background-repeat: no-repeat; display: block;
 }
 
-#eE1{background-image: url('Ee1pix.png'); background-position: center; background-repeat: no-repeat; display: none;}
-#eE2{background-image: url('eE2pix.png'); background-position: center; background-repeat: no-repeat; display: none;}
-#eE3{background-image: url('eE3pix.png'); background-position: center; background-repeat: no-repeat; display: none;}
+.sıvıbu{background-image: url('eE1pix.png');}
+.mavim{background-image: url('eE2pix.png');}
+.üzümsu{background-image: url('eE3pix.png');}
