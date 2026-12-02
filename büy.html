@@ -34,6 +34,58 @@
         }
         .büyçizimm{background-position: center; background-size: contain; background-repeat: no-repeat; height: 220px; width: 200px; }
 
+        #açıklamaAlanı {
+            display: flex;
+            height: 300px;
+            margin: 75px 15px 15px 15px;
+            border: 5px solid transparent;
+            border-image: linear-gradient(135deg, #f6e6b4 0%, #e6c875 50%, #f9f1d0 100%) 1;
+        }
+
+        #açıklamaKendi {
+            flex: 2;
+            min-height: 0;
+            overflow-y: auto;
+            margin-right: 5px;
+            padding: 5px;
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+
+        #açıklamaKendi::-webkit-scrollbar {
+            display: none;
+        }
+
+        #şüpheliBoşAlan {
+            flex: 1;
+            min-height: 0;
+            container-type: size; 
+            display: flex;
+            justify-content: center;
+            align-items: center; 
+        }
+
+        #çokDahaŞüpheli {
+            width: 80cqmin;
+            height: 80cqmin;
+            background-color: red;
+        }
+
+        @media (max-width: 680px) {
+            #açıklamaAlanı {
+                flex-direction: column;
+                height: 450px;
+            }
+            #açıklamaKendi {
+                flex: 1;
+                margin-right: 0;
+                margin-bottom: 5px;
+            }
+            #şüpheliBoşAlan {
+                flex: 1; 
+            }
+        }
+
 
     </style>
 </head>
@@ -69,18 +121,18 @@
     </header>
 
     <div id="cardConte">
-<!--R-->        <div style="background-color: cyan; color: blue;" class="cardd">
+<!--R-->        <div style="background-color: cyan; color: blue;" class="cardd" onclick="R()">
             <div class="büyçizimm" style="background-image: url('rübü.svg');">
                 
 
             </div>
             <div style="margin-top: 40px;">
                 <p style="justify-content: space-between; padding: 5px;">
-                    Rüzgar büyüsü: rüzgar ve rüzgar türleri oluşturabilir.
+                    Rüzgâr büyüsü: rüzgâr ve rüzgâr türleri oluşturabilir.
                 </p>
             </div>
         </div>
-<!--A-->        <div style="background-color: red; color: yellow;" class="cardd">
+<!--A-->        <div style="background-color: red; color: yellow;" class="cardd" onclick="A()">
            <div class="büyçizimm" style="background-image: url('atbü.svg');"> 
            </div>
 
@@ -92,7 +144,7 @@
                 </p>
             </div>
         </div>
-<!--S-->        <div style="background-color: navy; color: aqua;" class="cardd">
+<!--S-->        <div style="background-color: navy; color: aqua;" class="cardd" onclick="S()">
             <div class="büyçizimm" style="background-image: url('sbü.svg');"></div>
             <div>
                 <p style="justify-content: space-between; padding: 5px;">
@@ -102,7 +154,7 @@
                 </p>
             </div>
         </div>
-<!--T-->        <div style="background-color: rgb(166, 76, 2); color: rgb(2, 169, 2);" class="cardd">
+<!--T-->        <div style="background-color: rgb(166, 76, 2); color: rgb(2, 169, 2);" class="cardd" onclick="T()">
             <div class="büyçizimm" style="background-image: url('topbü.svg');"></div>
             <div>
                 <p style="justify-content: space-between; padding: 5px;">
@@ -111,8 +163,9 @@
                     çıkartıp onlarla oyun 
                     hamuru gibi oynamanı sağlar.
                 </p>
-            </div></div>
-<!--D-->        <div style="background-color: orangered; color: rgb(252, 252, 106);" class="cardd">
+            </div>
+        </div>
+<!--D-->        <div style="background-color: orangered; color: rgb(252, 252, 106);" class="cardd" onclick="D()">
             <div class="büyçizimm" style="background-image: url('dolbü.svg');"></div>
             <div>
                 <p style="justify-content: space-between; padding: 5px;">
@@ -122,16 +175,40 @@
                 </p>
             </div>
         </div>
-        <div class="cardd">
-            <img src="" alt="">
-            <div>
-                <p style="justify-content: space-between; padding: 5px;">
-                </p>
-            </div></div>
     </div>
+
+    
+    <div id="açıklamaAlanı">
+        <div id="açıklamaKendi">
+            <b style="color: blue;">Büyüler</b> bir sürü farklı işe yarar ve yapmanın bir sürü farklı yöntemi vardır.
+            Çoğu zaman havaya halka çizilip sihirli sözler söylenerek yapılır. Ama bunu yapmak için
+            tenkala organına ihtiyaç duyulur. Başka yöntemler arasında sihirli sözleri söylemek yerine
+            sihirli notaları çalmak veya sözleri bir parşömene yazıp o parşömeni kullanmak veya 
+            el hareketlerini kullanmak, havaya halka çizmek yerine gerekli sembolü (örnekler yukarıda) 
+            çizip üstüne dokunmak vardır. Havaya halka çizmek için sihirli karışımlar kullananlar (prens Preha)
+            da görülmüştür (biz tarafından). Ustalar sadece düşünce gücüyle (hemen özenmeyin tek bir büyüye yıllarca çalışmak gerekiyor)
+            büyü yapabilir. <br>
+            <i><b>Örnek büyüler:</b></i> Element büyüleri (hava, su, ateş, toprak vb.), kalkan büyüleri (kapkata büyüsü), 
+            ip büyüsü (isimden bir şey çıkartmaya çalışmayın, sadece ip atıyor), top büyüsü (geminin toplarında), 
+            ses yükseltme büyüsü.<br>
+            Belli bir büyü kataloğu gibi bir şey yoktur çünkü sürekli yeni büyüler keşfedilir / icat edilir.
+            Bunun en yaygın yolu da rüya görmektir.
+
+        </div>
+        <hr>
+        <div id="şüpheliBoşAlan">
+            <div id="çokDahaŞüpheli"></div>
+        </div>
+    </div>
+
 
     <!--hamburger-->
     <script src="hamburg.js"></script>
+
+    <!--sihir...lalalala lalala-->
+    <script>
+        function R(){}
+    </script>
 
 </body>
 </html>
