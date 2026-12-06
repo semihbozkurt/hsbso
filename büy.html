@@ -61,6 +61,7 @@
             min-height: 0;
             container-type: size; 
             display: flex;
+            flex-direction: column;
             justify-content: center;
             align-items: center; 
         }
@@ -69,6 +70,19 @@
             width: 80cqmin;
             height: 80cqmin;
             background-color: red;
+            border-radius: 50%;
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+        }
+
+        #bisim {
+            margin-top: 5px;
+            background: transparent;
+            border: none;
+            color: transparent;
+            cursor: default;
+            outline: none;
         }
 
         @media (max-width: 680px) {
@@ -192,12 +206,14 @@
             ip büyüsü (isimden bir şey çıkartmaya çalışmayın, sadece ip atıyor), top büyüsü (geminin toplarında), 
             ses yükseltme büyüsü.<br>
             Belli bir büyü kataloğu gibi bir şey yoktur çünkü sürekli yeni büyüler keşfedilir / icat edilir.
-            Bunun en yaygın yolu da rüya görmektir.
+            Bunun en yaygın yolu da rüya görmektir.<br><br>
+            Aşağıda büyü adını Türkçe karakterlerle yazabilirsiniz.
 
         </div>
         <hr>
         <div id="şüpheliBoşAlan">
             <div id="çokDahaŞüpheli"></div>
+            <input id="bisim" spellcheck="false" type="text">
         </div>
     </div>
 
@@ -207,7 +223,24 @@
 
     <!--sihir...lalalala lalala-->
     <script>
-        function R(){}
+        let kırmızı = document.getElementById('çokDahaŞüpheli')
+        let yazım = document.getElementById('bisim')
+        function R(){
+            kırmızı.style.backgroundImage = 'url("")' //resim
+            kırmızı.addEventListener('click',function(){
+                kırmızı.style.backgroundImage = 'url("")' //.gif
+
+                setTimeout(function(){
+                    yazım.style.border = '1px solid blue'
+                    yazım.style.color = "green"
+                    yazım.addEventListener('keydown',function(event){if(event.key==="Enter"){
+                        if(yazım.value.toLowerCase()=="furfüreas"){
+                            kırmızı.style.backgroundImage='url("")' //esinti.gif
+                        }
+                    }})
+                },3000)
+            })
+        }
     </script>
 
 </body>
