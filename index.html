@@ -215,6 +215,7 @@
                 <a href="kumyeli_baskını.html">Kumyeli baskını</a>
                 <a href="ele-gem-hi.html" id="elegemhi" style="display: none;">Gemilerin hikayesi</a>
                 <a href="Sen.html" id="Sihrene" style="display: none;">Sihir enerjisi(K3-B16)</a>
+                <a href="Amiralçattı.html" id="Amiral" style="display: none;">Amiral Çattı</a>
                 <div style="display: flex; justify-content: center; align-items: center;"><input type="text" id="innMenü" style="justify-items: center; height: 20px; width: 80px; color: green; padding: 2px; border-radius: 10px; border: 1px solid red; background: transparent;outline: none; margin-top: 20px;" value=""></div>
                 
             </nav>
@@ -484,8 +485,16 @@
     <script>
        let alan = document.getElementById('innMenü')
        let Egh = document.getElementById('elegemhi')
+       let Amiral = document.getElementById('Amiral')
+       let Sih = document.getElementById('Sihrene')
 
-       alan.addEventListener('keydown',function(event){if(event.key==='Enter'){if(alan.value.toLowerCase() == ('slenksten')){Egh.style.display='block'}}})
+       alan.addEventListener('keydown',function(event){if(event.key==='Enter'){
+        if(alan.value.toLowerCase() == ('slenksten')){Egh.style.display='block'}
+        else if(alan.value.toLowerCase() == ('miyav')){Amiral.style.display='block'}
+        else if(alan.value.toLowerCase() == ('minibüs')){Sih.style.display='block'}
+    }})
+
+       
     </script>
     <!--crousel lib-->
     <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
