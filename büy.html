@@ -226,7 +226,10 @@
         let kırmızı = document.getElementById('çokDahaŞüpheli')
         let yazım = document.getElementById('bisim')
         function R(){
-            kırmızı.style.backgroundImage = 'url("")' //resim
+            kırmızı.style.backgroundImage = 'url("byler/subüTEK.svg")' //resim
+            yazım.style.border = 'none'
+            yazım.style.color = "transparent"
+
             kırmızı.addEventListener('click',function(){
                 kırmızı.style.backgroundImage = 'url("")' //.gif
 
@@ -236,11 +239,14 @@
                     yazım.addEventListener('keydown',function(event){if(event.key==="Enter"){
                         if(yazım.value.toLowerCase()=="furfüreas"){
                             kırmızı.style.backgroundImage='url("")' //esinti.gif
+                            yazım.style.border = 'none'
+                            yazım.style.color = "transparent"
                         }
                     }})
                 },3000)
             })
         }
+
     </script>
 
 </body>
