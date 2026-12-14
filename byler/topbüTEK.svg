@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="204.6721mm"
+   height="205.0928mm"
+   viewBox="0 0 204.6721 205.0928"
+   version="1.1"
+   id="svg1"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1">
+    <rect
+       x="79.195961"
+       y="199.40411"
+       width="875.39819"
+       height="162.63457"
+       id="rect2" />
+  </defs>
+  <g
+     id="g9"
+     transform="matrix(1.5325779,0,0,1.4988283,-58.584631,-155.34608)"
+     style="font-size:20.5683px;font-family:'Times New Roman';-inkscape-font-specification:'Times New Roman, ';stroke:#000000;stroke-width:0.777387">
+    <ellipse
+       style="fill:none;stroke:#000000;stroke-width:2.4;stroke-dasharray:none;stroke-opacity:1"
+       id="path1"
+       cx="105"
+       cy="172.06273"
+       rx="65.573799"
+       ry="67.217712" />
+    <g
+       id="g2">
+      <rect
+         style="fill:none;stroke:#000000;stroke-width:2.67239;stroke-dasharray:none;stroke-opacity:1"
+         id="rect1"
+         width="22.373648"
+         height="23.395809"
+         x="169.53152"
+         y="20.965853"
+         transform="matrix(0.46927194,0.88305371,-0.43479087,0.90053145,0,0)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#rect1"
+         id="use1"
+         transform="translate(68.791704)" />
+    </g>
+    <use
+       x="0"
+       y="0"
+       xlink:href="#rect1"
+       id="use2"
+       transform="translate(34.395853,27.387678)" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:2.4292;stroke-dasharray:none;stroke-opacity:1"
+       d="M 58.120036,125.79956 152.4073,125.28335"
+       id="path2" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:2.4;stroke-dasharray:none;stroke-opacity:1"
+       d="m 104.95674,196.06892 0.37418,-70.34534"
+       id="path3" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:2.4;stroke-dasharray:none;stroke-opacity:1"
+       d="M 99.344082,208.79095 76.42572,197.285"
+       id="path4" />
+    <use
+       x="0"
+       y="0"
+       xlink:href="#path4"
+       id="use4"
+       transform="matrix(1,0,0,-1,34.925018,406.07596)" />
+  </g>
+</svg>

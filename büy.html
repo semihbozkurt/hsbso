@@ -59,8 +59,10 @@
         #şüpheliBoşAlan {
             flex: 1;
             min-height: 0;
-            container-type: size; 
+            container-type: size;
+            background-color: #F4E4BC; 
             display: flex;
+            margin: 5px;
             flex-direction: column;
             justify-content: center;
             align-items: center; 
@@ -69,7 +71,7 @@
         #çokDahaŞüpheli {
             width: 80cqmin;
             height: 80cqmin;
-            background-color: red;
+            background-color: inherit;
             border-radius: 50%;
             background-repeat: no-repeat;
             background-size: cover;
@@ -136,7 +138,7 @@
 
     <div id="cardConte">
 <!--R-->        <div style="background-color: cyan; color: blue;" class="cardd" onclick="R()">
-            <div class="büyçizimm" style="background-image: url('rübü.svg');">
+            <div class="büyçizimm" style="background-image: url('byler/rübü.svg');">
                 
 
             </div>
@@ -147,7 +149,7 @@
             </div>
         </div>
 <!--A-->        <div style="background-color: red; color: yellow;" class="cardd" onclick="A()">
-           <div class="büyçizimm" style="background-image: url('atbü.svg');"> 
+           <div class="büyçizimm" style="background-image: url('byler/atbü.svg');"> 
            </div>
 
             <div style="margin-top: 15px;">
@@ -159,7 +161,7 @@
             </div>
         </div>
 <!--S-->        <div style="background-color: navy; color: aqua;" class="cardd" onclick="S()">
-            <div class="büyçizimm" style="background-image: url('sbü.svg');"></div>
+            <div class="büyçizimm" style="background-image: url('byler/sbü.svg');"></div>
             <div>
                 <p style="justify-content: space-between; padding: 5px;">
                     Suyu hareket ettirmeyi sağlar. 
@@ -169,7 +171,7 @@
             </div>
         </div>
 <!--T-->        <div style="background-color: rgb(166, 76, 2); color: rgb(2, 169, 2);" class="cardd" onclick="T()">
-            <div class="büyçizimm" style="background-image: url('topbü.svg');"></div>
+            <div class="büyçizimm" style="background-image: url('byler/topbü.svg');"></div>
             <div>
                 <p style="justify-content: space-between; padding: 5px;">
                     Toprak büyüsü.
@@ -180,7 +182,7 @@
             </div>
         </div>
 <!--D-->        <div style="background-color: orangered; color: rgb(252, 252, 106);" class="cardd" onclick="D()">
-            <div class="büyçizimm" style="background-image: url('dolbü.svg');"></div>
+            <div class="büyçizimm" style="background-image: url('byler/dolbü.svg');"></div>
             <div>
                 <p style="justify-content: space-between; padding: 5px;">
                     Eşyalarınızı içine koyabileceğiniz 
@@ -225,13 +227,14 @@
     <script>
         let kırmızı = document.getElementById('çokDahaŞüpheli')
         let yazım = document.getElementById('bisim')
-        function R(){
-            kırmızı.style.backgroundImage = 'url("byler/subüTEK.svg")' //resim
+        function A(){
+            kırmızı.style.backgroundImage = 'url("byler/atbüTEK.svg")' //resim
             yazım.style.border = 'none'
             yazım.style.color = "transparent"
+            yazım.value=""
 
             kırmızı.addEventListener('click',function(){
-                kırmızı.style.backgroundImage = 'url("")' //.gif
+                kırmızı.style.backgroundImage = 'url("byler/ab.gif")' //.gif
 
                 setTimeout(function(){
                     yazım.style.border = '1px solid blue'
