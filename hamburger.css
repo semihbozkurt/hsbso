@@ -8,8 +8,8 @@
 
              body { margin: 0; font-family: sans-serif; background: #121212; color: white;}
 
-            #ld-mode{background-position: center; background-size: cover; background-image: url('dark-mode.svg');}
-            .Lmd{background-image: url('light-mode.svg') !important;}
+            #ld-mode{background-position: center; background-size: cover; background-image: url('Sembolsün/dark-mode.svg');}
+            .Lmd{background-image: url('Sembolsün/light-mode.svg') !important;}
 
            
             .header-footer {

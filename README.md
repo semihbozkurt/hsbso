@@ -1,5 +1,1 @@
-harita
-yazılar
-b ve i
-karakte
-bina
+Seyr Okyanusu kitap serisi için internet sitesi
