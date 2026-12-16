@@ -227,16 +227,18 @@
     <script>
         let kırmızı = document.getElementById('çokDahaŞüpheli')
         let yazım = document.getElementById('bisim')
+        let timy;
         function A(){
             kırmızı.style.backgroundImage = 'url("byler/atbüTEK.svg")' //resim
             yazım.style.border = 'none'
             yazım.style.color = "transparent"
             yazım.value=""
+            clearTimeout(timy)
 
             kırmızı.addEventListener('click',function(){
                 kırmızı.style.backgroundImage = 'url("byler/ab.gif")' //.gif
 
-                setTimeout(function(){
+                timy=setTimeout(function(){
                     yazım.style.border = '1px solid blue'
                     yazım.style.color = "green"
                     yazım.addEventListener('keydown',function(event){if(event.key==="Enter"){
@@ -255,11 +257,12 @@
             yazım.style.border = 'none'
             yazım.style.color = "transparent"
             yazım.value=""
+            clearTimeout(timy)
 
             kırmızı.addEventListener('click',function(){
                 kırmızı.style.backgroundImage = 'url("byler/ab.gif")' //.gif
 
-                setTimeout(function(){
+                timy=setTimeout(function(){
                     yazım.style.border = '1px solid blue'
                     yazım.style.color = "green"
                     yazım.addEventListener('keydown',function(event){if(event.key==="Enter"){
@@ -278,11 +281,12 @@
             yazım.style.border = 'none'
             yazım.style.color = "transparent"
             yazım.value=""
+            clearTimeout(timy)
 
             kırmızı.addEventListener('click',function(){
                 kırmızı.style.backgroundImage = 'url("byler/ab.gif")' //.gif
 
-                setTimeout(function(){
+                timy=setTimeout(function(){
                     yazım.style.border = '1px solid blue'
                     yazım.style.color = "green"
                     yazım.addEventListener('keydown',function(event){if(event.key==="Enter"){
@@ -301,11 +305,12 @@
             yazım.style.border = 'none'
             yazım.style.color = "transparent"
             yazım.value=""
+            clearTimeout(timy)
 
             kırmızı.addEventListener('click',function(){
                 kırmızı.style.backgroundImage = 'url("byler/ab.gif")' //.gif
 
-                setTimeout(function(){
+                timy=setTimeout(function(){
                     yazım.style.border = '1px solid blue'
                     yazım.style.color = "green"
                     yazım.addEventListener('keydown',function(event){if(event.key==="Enter"){
@@ -325,11 +330,12 @@
             yazım.style.border = 'none'
             yazım.style.color = "transparent"
             yazım.value=""
+            clearTimeout(timy)
 
             kırmızı.addEventListener('click',function(){
                 kırmızı.style.backgroundImage = 'url("byler/ab.gif")' //.gif
 
-                setTimeout(function(){
+                timy=setTimeout(function(){
                     yazım.style.border = '1px solid blue'
                     yazım.style.color = "green"
                     yazım.addEventListener('keydown',function(event){if(event.key==="Enter"){
